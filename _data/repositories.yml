@@ -5,6 +5,8 @@ repo_description_lines_max: 2
 
 github_repos:
   - IBM/Multi-GNN
-  - IBM/sim-search
+  - denheijmans/robust_multignn
+  - hcagri/MEGA-GNN-TMLR
+
 #  - jekyll/jekyll
 #  - mathjax/MathJax

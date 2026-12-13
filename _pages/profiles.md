@@ -1,8 +1,8 @@
 ---
 layout: profiles
 permalink: /people/
-title: Scalable Graph Learning Group
-description: Members of the Scalable Graph Learning (SGL) research group.
+title: team
+description: Members of the Scalable Graph Learning (SGL) research team.
 nav: true
 nav_order: 7
 
@@ -31,9 +31,4 @@ profiles:
       <p> <a href='https://scholar.google.com/citations?user=h7RJWfIAAAAJ'> Halil Çağrı Bilgi </a> </p> <br>
       <p>PhD student since June 2024</p> <br>
       <p>MSc in EEE, Middle East Technical University</p>
-  - align: left
-    more_info: >
-      <p> Andrea Li</p> <br>
-      <p>MSc student in DSAIT</p> <br>
-      <p>Personalized Task Head Aggregation for Federated Graph Learning</p> <br>
 ---
